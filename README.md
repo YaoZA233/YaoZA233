@@ -5,7 +5,7 @@
 
 # 🌸 ZhongHUi.
 
-### 在代码与生活之间，探索无限可能。
+### What you love is your life.
 
 保持好奇 · 持续探索 · 认真生活
 
