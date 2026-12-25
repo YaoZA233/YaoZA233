@@ -22,9 +22,9 @@
 
 一个喜欢探索技术、折腾开源软件，也对生活保持好奇的人。
 
-- 🎓 大一曾加入学校 RoboMaster / RoboCon 实验室，担任视觉组成员，接触 OpenCV、YOLO 与机器人视觉；大二选择退伍，结束了这段实验室经历。
+- 🎓 曾加入学校 RoboMaster / RoboCon 实验室，担任视觉组成员；后来退伍，结束了这段实验室经历。
 - 🐧 日常使用 Arch Linux，喜欢探索 Linux 与开源生态。
-- 💻 关注 Python、C++、Flutter 及软件开发。
+- 💻 关注 Python、Flutter 及软件开发。
 - 🌐 维护个人博客，探索 Cloudflare 与 Web 开发。
 
 ### 🛠️ Tech Stack
